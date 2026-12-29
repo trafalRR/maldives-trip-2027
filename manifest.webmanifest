@@ -1,0 +1,26 @@
+{
+  "name": "モルディブ新婚旅行しおり 2027",
+  "short_name": "モルディブしおり",
+  "description": "2027年1月21日〜27日 モルディブ新婚旅行しおり＆持ち物チェックリスト",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F4EF",
+  "theme_color": "#0E6B74",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
